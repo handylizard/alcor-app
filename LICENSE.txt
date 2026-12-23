@@ -1,0 +1,9 @@
+Alcor
+(c) 2026 handylizard. All rights reserved.
+
+You may download Alcor, use it, and share the unchanged setup for free. It comes as it
+is, without any warranty. Its own guides, skills and the other files in the folder
+"brain" are yours to change.
+
+Alcor contains the work of others under their own licenses. They are listed in
+LICENSES.txt in every installed copy, and on the page About in its settings.
