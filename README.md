@@ -10,8 +10,8 @@ An AI for your own Windows PC. It remembers what you tell it, learns from its mi
 
 | | |
 |---|---|
-| [**Alcor with the AIs**](https://github.com/handylizard/alcor-app/releases/latest/download/Alcor-setup-with-AIs.exe) | 109 MB. It fetches the AI that fits your PC after the installation, and everything for voice, pictures and code: 9 to 35 GB. |
-| [**Alcor without AIs**](https://github.com/handylizard/alcor-app/releases/latest/download/Alcor-setup.exe) | 109 MB. Pick an AI yourself, use the Ollama that you have, or connect an AI in the cloud. |
+| [**With the preinstalled AIs**](https://github.com/handylizard/alcor-app/releases/latest/download/Alcor-setup-with-AIs.exe) | 109 MB. The first time you open it, it downloads the AI that fits your PC, and everything for voice, pictures and code: 9 to 35 GB. |
+| [**Without the preinstalled AIs**](https://github.com/handylizard/alcor-app/releases/latest/download/Alcor-setup.exe) | 109 MB. Pick an AI yourself, use the Ollama that you have, or connect an AI in the cloud. |
 
 For Windows 11, 64-bit. Alcor isn't signed with a paid certificate, so Windows warns about it. The [website](https://handylizard.github.io/alcor-app/#download) says what to do then, and how to check that your download is the real one.
 
